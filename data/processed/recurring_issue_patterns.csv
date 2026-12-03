@@ -1,0 +1,131 @@
+category,issue_type,error_code,root_cause,ticket_count,avg_age_hours
+VoIP,Phone registration failure,VOIP-503,SIP registration failure,5,1687.8
+Accounting Integration,Invoice sync failure,SYNC-409,Duplicate sync retry,5,1545.4
+SMS,SMS delivery failure,SMS-429,Provider delay,4,2507.2
+Accounting Integration,Customer mapping error,SMS-429,Invalid field mapping,2,1000.2
+SMS,SMS provider rejection,NONE,Carrier rejection,2,2661.2
+Accounting Integration,Duplicate accounting record,SMS-429,Tax configuration mismatch,2,2568.1
+Authentication,Expired integration token,SMS-400,Invalid API token,2,454.8
+Authentication,User login failure,VOIP-408,Permission mismatch,2,3190.2
+Accounting Integration,Tax mapping error,SYNC-400,Incorrect customer identifier,2,847.4
+Authentication,Permission error,SMS-429,Invalid API token,2,2679.9
+SMS,SMS delivery failure,SYNC-401,Provider delay,2,2941.1
+SMS,SMS delivery failure,SMS-429,Invalid destination number,2,1588.3
+Accounting Integration,Customer mapping error,SMS-429,Incorrect customer identifier,1,4510.5
+Accounting Integration,Duplicate accounting record,VOIP-503,Incorrect customer identifier,1,36.0
+Accounting Integration,Duplicate accounting record,SYNC-400,Tax configuration mismatch,1,2728.8
+Accounting Integration,Duplicate accounting record,SYNC-401,Duplicate sync retry,1,18.5
+Accounting Integration,Duplicate accounting record,AUTH-401,Tax configuration mismatch,1,51.8
+Accounting Integration,Customer mapping error,SYNC-409,Tax configuration mismatch,1,51.5
+Accounting Integration,Invoice sync failure,SMS-400,Tax configuration mismatch,1,2816.9
+Accounting Integration,Invoice sync failure,NONE,Incorrect customer identifier,1,28.0
+Accounting Integration,Invoice sync failure,SYNC-400,Invalid field mapping,1,44.3
+Accounting Integration,Invoice sync failure,SYNC-400,Duplicate sync retry,1,8.1
+Accounting Integration,Invoice sync failure,VOIP-503,Expired accounting token,1,2739.9
+Accounting Integration,Payment sync failure,NONE,Incorrect customer identifier,1,25.4
+Accounting Integration,Payment sync failure,NONE,Tax configuration mismatch,1,3.5
+Accounting Integration,Invoice sync failure,SYNC-409,Incorrect customer identifier,1,1615.4
+Accounting Integration,Payment sync failure,SMS-400,Incorrect customer identifier,1,1678.0
+Accounting Integration,Payment sync failure,SMS-400,Tax configuration mismatch,1,24.3
+Accounting Integration,Tax mapping error,SMS-400,Duplicate sync retry,1,3007.0
+Accounting Integration,Duplicate accounting record,VOIP-503,Invalid field mapping,1,15.5
+Accounting Integration,Invoice sync failure,AUTH-401,Incorrect customer identifier,1,30.1
+Accounting Integration,Duplicate accounting record,AUTH-403,Incorrect customer identifier,1,689.4
+Accounting Integration,Customer mapping error,VOIP-503,Invalid field mapping,1,14.0
+Accounting Integration,Customer mapping error,VOIP-408,Duplicate sync retry,1,2556.8
+Authentication,API authentication failure,AUTH-401,User configuration issue,1,785.9
+Authentication,API authentication failure,AUTH-401,Expired credentials,1,4587.4
+Accounting Integration,Tax mapping error,SYNC-401,Invalid field mapping,1,54.1
+Authentication,API authentication failure,SMS-400,Expired credentials,1,42.4
+Authentication,API authentication failure,VOIP-503,Invalid API token,1,23.7
+Authentication,API authentication failure,VOIP-503,User configuration issue,1,1337.7
+Authentication,API authentication failure,SMS-429,Expired credentials,1,32.8
+Authentication,API authentication failure,SMS-400,User configuration issue,1,32.5
+Authentication,Expired integration token,SMS-400,Expired credentials,1,2923.8
+Authentication,Expired integration token,AUTH-401,Invalid API token,1,23.0
+Authentication,Permission error,SYNC-401,Invalid API token,1,51.0
+Authentication,Permission error,SYNC-409,Permission mismatch,1,37.3
+Authentication,Permission error,VOIP-503,Expired credentials,1,2755.6
+Authentication,User login failure,AUTH-401,Expired credentials,1,3626.8
+Authentication,User login failure,AUTH-401,Permission mismatch,1,42.9
+Authentication,API authentication failure,SMS-429,Permission mismatch,1,2119.7
+Authentication,User login failure,SMS-400,Expired credentials,1,3427.5
+Authentication,User login failure,SMS-400,Invalid API token,1,1789.7
+Authentication,User login failure,SYNC-400,Permission mismatch,1,1879.0
+Authentication,User login failure,SMS-429,Expired credentials,1,42.0
+Authentication,User login failure,SYNC-400,User configuration issue,1,4485.1
+Authentication,User login failure,SYNC-401,Invalid API token,1,32.4
+Authentication,User login failure,SYNC-401,Permission mismatch,1,44.0
+Authentication,User login failure,VOIP-408,Expired credentials,1,39.0
+SMS,Inbound SMS missing,AUTH-401,Provider delay,1,61.9
+SMS,Inbound SMS missing,AUTH-403,Provider delay,1,67.0
+SMS,Inbound SMS missing,SMS-400,Blocked sender,1,2949.3
+Accounting Integration,Payment sync failure,SYNC-400,Tax configuration mismatch,1,3630.7
+Accounting Integration,Tax mapping error,SMS-400,Invalid field mapping,1,5559.6
+Accounting Integration,Invoice sync failure,AUTH-401,Tax configuration mismatch,1,50.1
+Accounting Integration,Duplicate accounting record,SMS-429,Duplicate sync retry,1,2168.2
+Accounting Integration,Duplicate accounting record,SMS-429,Expired accounting token,1,19.9
+SMS,Inbound SMS missing,VOIP-503,Invalid destination number,1,13.9
+SMS,Inbound SMS missing,VOIP-408,Carrier rejection,1,3882.9
+SMS,Inbound SMS missing,SYNC-409,Blocked sender,1,28.4
+SMS,Inbound SMS missing,SYNC-401,Messaging configuration error,1,23.1
+SMS,Inbound SMS missing,SYNC-401,Carrier rejection,1,44.0
+SMS,Invalid phone number format,NONE,Carrier rejection,1,18.4
+SMS,Invalid phone number format,SMS-429,Messaging configuration error,1,5496.1
+SMS,Invalid phone number format,SMS-429,Carrier rejection,1,31.4
+SMS,Invalid phone number format,VOIP-408,Carrier rejection,1,47.0
+SMS,Invalid phone number format,VOIP-408,Invalid destination number,1,1.3
+SMS,Invalid phone number format,VOIP-503,Provider delay,1,35.3
+SMS,Outbound SMS delayed,SYNC-401,Invalid destination number,1,12.1
+SMS,Invalid phone number format,SYNC-400,Carrier rejection,1,4.3
+SMS,Invalid phone number format,SYNC-401,Messaging configuration error,1,42.2
+SMS,Invalid phone number format,SYNC-409,Messaging configuration error,1,878.6
+SMS,Invalid phone number format,SMS-429,Provider delay,1,25.5
+SMS,SMS delivery failure,SMS-400,Invalid destination number,1,536.6
+SMS,SMS delivery failure,NONE,Invalid destination number,1,2414.6
+SMS,Outbound SMS delayed,VOIP-408,Blocked sender,1,64.2
+SMS,Outbound SMS delayed,SYNC-409,Invalid destination number,1,8.3
+SMS,SMS delivery failure,SYNC-401,Invalid destination number,1,2899.0
+SMS,SMS delivery failure,VOIP-503,Blocked sender,1,1514.3
+SMS,SMS provider rejection,AUTH-401,Blocked sender,1,1459.1
+SMS,SMS provider rejection,NONE,Messaging configuration error,1,3525.0
+SMS,SMS provider rejection,SMS-400,Blocked sender,1,4143.2
+SMS,SMS provider rejection,SYNC-409,Provider delay,1,879.4
+SMS,SMS provider rejection,VOIP-408,Messaging configuration error,1,20.3
+VoIP,Call quality issue,NONE,Firewall restriction,1,5.8
+VoIP,Call quality issue,SYNC-401,Device configuration issue,1,62.3
+VoIP,Dropped calls,AUTH-403,SIP registration failure,1,7.8
+VoIP,Dropped calls,NONE,SIP registration failure,1,261.7
+SMS,Invalid phone number format,VOIP-408,Blocked sender,1,3080.8
+VoIP,Dropped calls,SYNC-401,Firewall restriction,1,51.2
+VoIP,Dropped calls,VOIP-503,Device configuration issue,1,27.3
+VoIP,Inbound call failure,AUTH-401,Firewall restriction,1,89.2
+VoIP,Dropped calls,VOIP-503,Network latency,1,56.6
+VoIP,Inbound call failure,AUTH-403,SIP registration failure,1,4990.8
+VoIP,Inbound call failure,NONE,Carrier routing issue,1,45.9
+VoIP,Inbound call failure,NONE,Network latency,1,2366.2
+VoIP,Inbound call failure,AUTH-403,Carrier routing issue,1,5824.6
+VoIP,Inbound call failure,SYNC-409,Firewall restriction,1,5754.6
+VoIP,Inbound call failure,SYNC-409,SIP registration failure,1,58.5
+VoIP,Inbound call failure,VOIP-408,Firewall restriction,1,63.2
+VoIP,Inbound call failure,VOIP-503,Firewall restriction,1,54.7
+VoIP,Inbound call failure,VOIP-503,Network latency,1,12.5
+VoIP,Outbound call failure,AUTH-401,Firewall restriction,1,1321.9
+VoIP,Outbound call failure,SMS-429,Firewall restriction,1,3387.9
+VoIP,Inbound call failure,SMS-429,Firewall restriction,1,5358.8
+VoIP,Outbound call failure,SYNC-401,Carrier routing issue,1,45.2
+VoIP,Outbound call failure,VOIP-408,Device configuration issue,1,36.9
+VoIP,Outbound call failure,VOIP-408,SIP registration failure,1,12.3
+VoIP,Outbound call failure,VOIP-408,Network latency,1,1767.4
+VoIP,Outbound call failure,VOIP-503,SIP registration failure,1,51.5
+VoIP,Phone registration failure,AUTH-401,SIP registration failure,1,29.2
+VoIP,Phone registration failure,SMS-400,Carrier routing issue,1,4901.2
+VoIP,Outbound call failure,VOIP-503,Device configuration issue,1,3034.7
+VoIP,Phone registration failure,SMS-400,Device configuration issue,1,35.2
+VoIP,Phone registration failure,SMS-429,Carrier routing issue,1,3549.2
+VoIP,Phone registration failure,SYNC-401,Carrier routing issue,1,63.9
+VoIP,Phone registration failure,SMS-429,Device configuration issue,1,2392.7
+VoIP,Phone registration failure,SYNC-409,Network latency,1,3557.0
+VoIP,Phone registration failure,VOIP-408,Carrier routing issue,1,4827.4
+VoIP,Phone registration failure,VOIP-408,Firewall restriction,1,61.9
+VoIP,Phone registration failure,VOIP-503,Firewall restriction,1,50.0
